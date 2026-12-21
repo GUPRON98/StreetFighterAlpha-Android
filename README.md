@@ -1,43 +1,40 @@
-# 🥊 Street Fighter Alpha: Warriors' Dreams — Android Port + Built-in Cheat Engine
+# StreetFighterAlpha — Android
 
-[![Platform](https://img.shields.io/badge/Platform-Android%205.0%E2%80%9316-3DDC84.svg?logo=android&logoColor=white)](https://github.com/GUPRON98/StreetFighterAlpha-Android)
-[![SDK](https://img.shields.io/badge/SDK-min%2021%20%7C%20target%2034-orange.svg)](https://github.com/GUPRON98/StreetFighterAlpha-Android)
+Port komunitas edisi Java ME untuk Android dengan tampilan layar penuh, kontrol sentuh, dan menu cheat.
 
-Port Android dari **Street Fighter Alpha: Warriors' Dreams** (Sony Ericsson X1i `800x480` J2ME) dengan tampilan **Fullscreen Landscape**, **Full Touchscreen Controls**, **Built-in Cheat Engine (`⚡ CHEAT`)**, dan **Menu Opsi (`⚙ OPSI`)**.
+**[Unduh StreetFighterAlpha-v1.0.0.apk](StreetFighterAlpha-v1.0.0.apk)** · Android 5.0 ke atas
 
----
+Street Fighter Alpha (Gameloft) — game Java ME yang diport native ke Android. Bytecode asli game dijalankan di atas runtime J2ME kustom, bukan emulator dan bukan remake.
 
-## 📸 Screenshots
+## Screenshot
 
-| Character Select | Gameplay Fullscreen |
-| :---: | :---: |
-| ![Select Fighter](screenshots/select.png) | ![Gameplay](screenshots/gameplay.png) |
+| Cheat Panel | Menu |
+|---|---|
+| ![cheat-panel](screenshots/cheat-panel.png) | ![menu](screenshots/menu.png) |
 
----
+| Shot1 | Shot2 |
+|---|---|
+| ![shot1](screenshots/shot1.png) | ![shot2](screenshots/shot2.png) |
 
-## ⚡ Fitur Utama
+## Fitur
 
-- 📱 **Fullscreen Landscape (`800x480`)**: Mendukung mode layar penuh (*stretch*) maupun aspek rasio asli melalui tombol `⚙ OPSI`, plus pengaturan target FPS dan getar tombol.
-- 👆 **Full Touchscreen Support**: Kontrol sentuh arcade native dipetakan penuh ke layar landscape.
-- ⚡ **Built-in Cheat Engine (`⚡ CHEAT`)**:
-  - 🛡️ **Godmode P1 (Kebal)** `[ON/OFF]`
-  - 🔥 **Super Combo Penuh (Lv.3)** `[ON/OFF]`
-  - 💀 **Musuh 1-Hit KO (HP = 1)** `[ON/OFF]`
-  - 💖 **Darah P1 Penuh (Max HP)**
-  - ⚡ **Aktifkan Semua Cheat Sekaligus**
+- Layar penuh stretch mengikuti HP yang menginstal, tanpa letterbox dan tanpa band hitam.
+- Rotasi otomatis sensor dua arah mengikuti orientasi game.
+- Kontrol sentuh bawaan game, tombol overlay hanya untuk aksi yang tidak bisa dilakukan sentuh dan Back.
+- Tombol Back Android state-aware: pause saat gameplay, resume dari pause, kembali saat di menu.
+- Save RMS asli dipertahankan.
+- Tanpa izin internet, bisa dimainkan offline penuh.
 
----
+## Menu Cheat
 
-## 📦 Download APK
+Tekan tombol **★ CHEAT** (bisa digeser) untuk membuka panel cheat berbahasa Indonesia:
 
-Unduh file APK siap pasang di **[Releases v1.0](https://github.com/GUPRON98/StreetFighterAlpha-Android/releases/tag/v1.0)** atau langsung:
-- **[StreetFighterAlpha.apk](https://github.com/GUPRON98/StreetFighterAlpha-Android/releases/download/v1.0/StreetFighterAlpha.apk)** (`minSdkVersion 21`, `targetSdkVersion 34`, pure Java/Smali tanpa native `.so`)
+- Lihat panel ★ CHEAT di dalam game
 
----
+## Instalasi dan cara pakai
 
-## 🛠️ Build dari Source (Termux / Linux)
+1. Unduh **StreetFighterAlpha-v1.0.0.apk** dari repo ini.
+2. Buka APK dan ikuti petunjuk pemasangan Android.
+3. Mainkan langsung, tidak perlu internet dan tidak perlu login.
 
-```bash
-chmod +x build_apk.sh
-./build_apk.sh
-```
+Ini adalah port komunitas.
